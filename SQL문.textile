@@ -1,0 +1,33 @@
+*부서 테이블*
+
+<pre><code>
+CREATE TABLE `cms`.`dept` (
+  `dept_no` INT auto_increment NOT NULL,
+  `dept_name` VARCHAR(30) NOT NULL,
+  PRIMARY KEY (`dept_no`))
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8;
+</code></pre>
+
+
+***
+
+*사원 테이블*
+
+<pre><code>
+CREATE TABLE `cms`.`member` (
+  `mem_id` VARCHAR(50) NOT NULL,
+  `mem_pw` VARCHAR(50) NOT NULL,
+  `mem_name` VARCHAR(30) NOT NULL,
+  `mem_jumin` VARCHAR(13) NOT NULL,
+  `mem_postnum` VARCHAR(5) NULL,
+  `mem_addr` VARCHAR(255) NULL,
+  `mem_hp` VARCHAR(11) NOT NULL,
+  `mem_position` VARCHAR(30) NULL,
+  `mem_authority` CHAR(1) NOT NULL,
+  `dept_no` INT NOT NULL,
+  PRIMARY KEY (`mem_id`),
+CONSTRAINT FK_cms_dept FOREIGN KEY(dept_no) REFERENCES dept(dept_no));
+</code></pre>
+
+
