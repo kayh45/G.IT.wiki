@@ -1,1 +1,1 @@
-[SQL문 링크](G.IT/Car_Management_System/WebContent/sql/all.sql)
+[SQL문 링크](https://github.com/kayh45/G.IT/blob/master/Car_Management_System/WebContent/sql/all.sql)
